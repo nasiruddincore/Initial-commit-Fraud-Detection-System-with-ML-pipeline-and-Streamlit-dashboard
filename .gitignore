@@ -1,0 +1,6 @@
+echo venv/ > .gitignore
+echo __pycache__/ >> .gitignore
+echo *.pyc >> .gitignore
+echo models/*.pkl >> .gitignore
+echo data/creditcard.csv >> .gitignore
+echo .streamlit/ >> .gitignore
